@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohamad Ali Al Fakih</h1>
-<h3 align="center">A Data Analyst</h3>
+
 
 - 🔭 I’m currently completing the **SE factory, AIE Bootcamp**
 
