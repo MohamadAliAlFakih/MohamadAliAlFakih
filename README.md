@@ -1,10 +1,9 @@
 <h1 align="center">Hi 👋, I'm Mohamad Ali Al Fakih</h1>
-<h3 align="center">An aspiring Computer Science student,
-  with an Analytical Mind and a strong foundation in data and technology</h3>
+<h3 align="center">A Data Analyst</h3>
 
-- 🔭 I’m currently completing the **SE factory, Foundations of Computer Science course**
+- 🔭 I’m currently completing the **SE factory, AIE Bootcamp**
 
-- 🌱 I’m currently learning **Basics of Python, Functions, Recursion, Sorting and Searching Algorithms, Object Oriented Programming and Introduction to Web Development (HTML, CSS, JavaScript, PHP, and SQL)**
+- 🌱 I’m currently learning **AI Engineering - Machine Learning**
 
 - 📫 How to reach me **MohamadAli.AlFakih@hotmail.com**
 
