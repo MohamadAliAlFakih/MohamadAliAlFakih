@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Mohamad Ali Al Fakih</h1>
 
 
-- 🔭 I’m currently completing the **SE factory, AIE Bootcamp**
+- 🔭 I recently completed the **SE factory, AIE Bootcamp**
 
-- 🌱 I’m currently learning **AI Engineering - Machine Learning**
+- 🌱 I work in **AI / Data Engineering - Machine Learning**
 
 - 📫 How to reach me **MohamadAli.AlFakih@hotmail.com**
 
